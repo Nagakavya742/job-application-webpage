@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>
+       Web Page
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Delius&family=Nova+Round&family=Roboto:ital,wdth,wght@1,75,469&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+      h2{
+        text-align: center;
+        color:black;
+        
+      }
+    </style>
+  </head>
+  <body>
+    <div id="navbar">
+      <img  id="logo"src="https://jovian-py.readthedocs.io/en/latest/_images/jovian_horizontal_logo.svg" alt="Jovian logo" >
+    </div>
+    <img id="banner" src="pic.png" alt="banner" title="Better work" height="360" length="200">
+    
+    <h1 style="text-align: center; color: green;">About Jovian</h1>
+   
+    <div id="about">
+      <div id="description">
+        <P style="margin-top:0;">
+          At Jovian we're on a mission to build the reputed <i>technical university</i> and
+          we're building it completely <span style="text-decoration: line-through;">online</span>.We offer several beginner friendly
+          courses that are taken by 300,000+ register users
+          technical strong
+        </p>
+        <p>
+          We also offer 2 industry focused Bootcamps:
+          <ol>
+            <li>
+              <a href="https://jovian.com/learn/web-development-with-html-and-css" target="_blank"> 
+                Jovian Full Stack Developer Bootcamp
+              </a>
+            </li>
+            <li>
+              <a href="https://jovian.com/learn/data-analysis-with-python-zero-to-pandas" target="_blank">
+                Jovian Data Science Bootcamp
+              </a>
+            </li>
+          </ol>
+        </p>
+      </div>
+      <div id="team">
+        <img id="team-image" src="team.png" title="Network=NetWorth" alt="teamwork"  >
+      </div>
+    </div>
+    
+    
+    <h2 style="color:#222222">Job Opportunities</h2>
+    <div id="jobs">
+      <table  id="jobs-table">
+        <tr class="jobs-header-row">
+          <th rowspan="2"> Job Title</th>
+          <th colspan="2">Location</th>
+          <th rowspan="2">Salary</th>
+          <th rowspan="2">Posted On</th>
+        </tr>
+        <tr class="jobs-header-row">
+          <th>City</th>
+          <th>Country</th>
+        </tr>
+        <tr class="jobs-data-row">
+          <td>Frontend Developer </td>
+          <td>Benguluru</td>
+          <td>India</td>
+          <td>$12,00,00</td>
+          <td>Mar 3, 2023</td>
+        </tr>
+        <tr class="jobs-data-row" >
+          <td> Full Stack Developer</td>
+          <td>New Delhi</td>          
+          <td>India</td>
+          <td>$15,00,00</td>
+          <td>Feb 1, 2023</td>         
+        </tr>
+        <tr class="jobs-data-row">
+          <td> Data Scientist</td>
+          <td>San Francisco</td>
+          <td>USA</td>
+          <td>$175,00</td>
+          <td>Dec 22, 2022</td>         
+        </tr>
+        <tr class="jobs-data-row">
+          <td>Machine Learning Engineer</td>
+          <td colspan="2">Remote</td>
+          <td>$80,000</td>
+          <td>Sep 19, 2022</td>         
+        </tr>
+      </table>
+
+
+    <div id="application">
+      <h2>Submit your application</h2>
+      <form 
+        id="Application-form"
+        action="https://formbold.com/s/6lEKp"
+        method="POST"
+        enctype="multipart/form-data"
+        >
+
+        <div class="form-group">
+          <label for="name">Full Name</label><br>
+          <input type="text" id="name" name="Full Name" required placeholder="User Name">
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label><br>
+          <input type ="email" id="email" name="Email Add" placeholder="username@gmail.com">
+        </div>
+
+        <div class="form-group">
+          <label for="contact no">Contact Number</label><br>
+          <input type="number" id="Number" name="Contact NO" required placeholder="+917356248685">
+        </div>
+
+        <div class="form-group">
+          <label for="dob">Date of Birth</label><br>
+          <input type="date" id="dob" name="dob" required >
+        </div>
+
+        <div class="form-group">
+          <label for="position">Position applied for</label><br>
+          <select name="position applied" id="position" required>
+            <option value="">Select position</option>
+            <option value="frontend">Frontend Developer</option>
+            <option value="Full stack Developer">Full stack Developer </option>
+            <option value="data scientist">Data Analyst</option>
+            <option value="ML Engineer">ML Engineer</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="resume">Upload Resume</label><br>
+          <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx" required>
+        </div>
+
+        <div  class="form-group">
+          <label for="cover letter">Cover Letter</label><br>
+          <textarea name="cover letter" id="coverletter" rows="5"  placeholder="Explain what makes you suitable for the job.."></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="terms"><br>
+          <input type="checkbox" id="terms" name="terms"
+          required>
+          I agree to the terms and conditions</label>
+        </div>
+
+        <div class="form-group">
+          <input type="submit" value="submit">
+        </div>
+
+      </form>
+
+      
+    </div>
+    
+
+      
+    
+    </div>
+    
+   
+    <div id="footer">
+      <ul  id="footer-links">      
+       <li>
+          <a href="https://jovian.com/learn" target="_blank">
+            Courses
+          </a>
+        </li>
+        <li>
+          <a href="https://jovian.com/learn" target="_blank">
+            Programs
+          </a>
+        </li>
+        <li>
+          <a href="https://youtube.com/@jovianhq" target="_blank">
+            Youtube
+          </a>
+        </li>
+      </ul>
+      <span class="copyright">© 2023,Jovian</span>
+    </div>
+    
+  </body>
+</html>
